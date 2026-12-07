@@ -63,6 +63,16 @@ class EngineTest extends TestCase {
 			->will($this->returnCallback(function ($text, $parameters = []) {
 				return \vsprintf($text, $parameters);
 			}));
+		$this->l10n
+			->method('n')
+			->will($this->returnCallback(function ($text_singular, $text_plural, $count, $parameters = []) {
+				if ($count === 1) {
+					$text = $text_singular;
+				} else {
+					$text = $text_plural;
+				}
+				return \vsprintf($text, $parameters);
+			}));
 
 		$this->random = \OC::$server->getSecureRandom();
 		$this->db = $this->createMock(IDBConnection::class);
