@@ -51,7 +51,7 @@
     "_At least one lowercase letter_::_At least %n lowercase letters_" : ["Minst %n liten bokstav","Minst %n små bokstäver"],
     "_At least one uppercase letter_::_At least %n uppercase letters_" : ["Minst %n versal","Minst %n versaler"],
     "_At least one number_::_At least %n numbers_" : ["Minst %n siffra","Minst %n siffror"],
-    "_At least one special character_::_At least %d special characters_" : ["Minst %d specialtecken","Minst %d specialtecken"],
+    "_At least one special character_::_At least %d special characters_" : ["Minst ett specialtecken","Minst %d specialtecken"],
     "Only special characters \"%s\" are allowed" : "Endast specialtecknen \"%s\" är tillåtna"
 },"pluralForm" :"nplurals=2; plural=(n != 1);"
 }
